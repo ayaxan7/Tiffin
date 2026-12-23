@@ -1,0 +1,482 @@
+[
+  {
+    "id": "amma-sapadu",
+    "name": "Amma’s Sapadu",
+    "cuisine": "Tamil home-style",
+    "price": 95,
+    "category": "veg",
+    "rating": 4.9,
+    "neighbourhood": "Indiranagar",
+    "description": "Comfort in every spoonful, from Meena’s family kitchen.",
+    "menu": [
+      {
+        "day": "Monday",
+        "meal": "Sambar, beans poriyal, rice & curd"
+      },
+      {
+        "day": "Tuesday",
+        "meal": "Lemon rice, potato roast & appalam"
+      },
+      {
+        "day": "Wednesday",
+        "meal": "Keerai kootu, rasam & steamed rice"
+      },
+      {
+        "day": "Thursday",
+        "meal": "Vegetable kurma, chapati & curd rice"
+      },
+      {
+        "day": "Friday",
+        "meal": "Vatha kuzhambu, cabbage poriyal & rice"
+      },
+      {
+        "day": "Saturday",
+        "meal": "Ven pongal, coconut chutney & sambar"
+      },
+      {
+        "day": "Sunday",
+        "meal": "Vegetable biryani, onion raita & kesari"
+      }
+    ]
+  },
+  {
+    "id": "punjabi-rasoi",
+    "name": "Harpreet’s Rasoi",
+    "cuisine": "Punjabi",
+    "price": 130,
+    "category": "veg",
+    "rating": 4.8,
+    "neighbourhood": "Koramangala",
+    "description": "Slow-simmered dals and soft phulkas, made fresh by Harpreet.",
+    "menu": [
+      {
+        "day": "Monday",
+        "meal": "Rajma, jeera rice & onion salad"
+      },
+      {
+        "day": "Tuesday",
+        "meal": "Chole, phulka & cucumber raita"
+      },
+      {
+        "day": "Wednesday",
+        "meal": "Dal makhani, rice & aloo gobi"
+      },
+      {
+        "day": "Thursday",
+        "meal": "Palak paneer, phulka & salad"
+      },
+      {
+        "day": "Friday",
+        "meal": "Kadhi pakora, rice & pickle"
+      },
+      {
+        "day": "Saturday",
+        "meal": "Mixed dal, methi roti & curd"
+      },
+      {
+        "day": "Sunday",
+        "meal": "Paneer matar, pulao & kheer"
+      }
+    ]
+  },
+  {
+    "id": "bengal-table",
+    "name": "Bengal Table",
+    "cuisine": "Bengali",
+    "price": 155,
+    "category": "non-veg",
+    "rating": 4.7,
+    "neighbourhood": "HSR Layout",
+    "description": "Anindita’s seasonal Bengali lunches with a taste of Kolkata.",
+    "menu": [
+      {
+        "day": "Monday",
+        "meal": "Rohu macher jhol, rice & aloo bhaja"
+      },
+      {
+        "day": "Tuesday",
+        "meal": "Chicken kosha, rice & cucumber salad"
+      },
+      {
+        "day": "Wednesday",
+        "meal": "Moong dal, begun bhaja & fish curry"
+      },
+      {
+        "day": "Thursday",
+        "meal": "Egg curry, rice & tomato chutney"
+      },
+      {
+        "day": "Friday",
+        "meal": "Mustard fish, rice & sautéed greens"
+      },
+      {
+        "day": "Saturday",
+        "meal": "Chicken stew, rice & vegetables"
+      },
+      {
+        "day": "Sunday",
+        "meal": "Fish paturi, pulao & payesh"
+      }
+    ]
+  },
+  {
+    "id": "swaad-ghar",
+    "name": "Swaad Ghar",
+    "cuisine": "Gujarati",
+    "price": 110,
+    "category": "veg",
+    "rating": 4.8,
+    "neighbourhood": "Jayanagar",
+    "description": "Light, balanced Gujarati thalis from Hetal’s home.",
+    "menu": [
+      {
+        "day": "Monday",
+        "meal": "Gujarati dal, rotli, rice & tindora"
+      },
+      {
+        "day": "Tuesday",
+        "meal": "Sev tameta, thepla & chaas"
+      },
+      {
+        "day": "Wednesday",
+        "meal": "Kadhi, khichdi & potato shaak"
+      },
+      {
+        "day": "Thursday",
+        "meal": "Dudhi chana dal, rotli & rice"
+      },
+      {
+        "day": "Friday",
+        "meal": "Bhindi shaak, dal, rotli & salad"
+      },
+      {
+        "day": "Saturday",
+        "meal": "Handvo, chutney & vegetable pulao"
+      },
+      {
+        "day": "Sunday",
+        "meal": "Undhiyu, puri & shrikhand"
+      }
+    ]
+  },
+  {
+    "id": "malabar-pot",
+    "name": "The Malabar Pot",
+    "cuisine": "Kerala",
+    "price": 160,
+    "category": "non-veg",
+    "rating": 4.9,
+    "neighbourhood": "BTM Layout",
+    "description": "Nisha’s coconut-rich curries and fragrant Malabar spices.",
+    "menu": [
+      {
+        "day": "Monday",
+        "meal": "Fish moilee, matta rice & thoran"
+      },
+      {
+        "day": "Tuesday",
+        "meal": "Chicken curry, appam & salad"
+      },
+      {
+        "day": "Wednesday",
+        "meal": "Egg roast, puttu & kadala curry"
+      },
+      {
+        "day": "Thursday",
+        "meal": "Fish curry, rice & cabbage thoran"
+      },
+      {
+        "day": "Friday",
+        "meal": "Chicken stew, idiyappam & pickle"
+      },
+      {
+        "day": "Saturday",
+        "meal": "Prawn curry, rice & avial"
+      },
+      {
+        "day": "Sunday",
+        "meal": "Malabar chicken biryani & raita"
+      }
+    ]
+  },
+  {
+    "id": "millet-mane",
+    "name": "Millet Mane",
+    "cuisine": "Karnataka",
+    "price": 105,
+    "category": "veg",
+    "rating": 4.6,
+    "neighbourhood": "JP Nagar",
+    "description": "Everyday Karnataka favourites from Savitha’s kitchen.",
+    "menu": [
+      {
+        "day": "Monday",
+        "meal": "Ragi mudde, bassaru & greens"
+      },
+      {
+        "day": "Tuesday",
+        "meal": "Bisi bele bath, raita & papad"
+      },
+      {
+        "day": "Wednesday",
+        "meal": "Jolada rotti, ennegayi & kosambari"
+      },
+      {
+        "day": "Thursday",
+        "meal": "Rice, huli & beans palya"
+      },
+      {
+        "day": "Friday",
+        "meal": "Akki rotti, chutney & vegetable saagu"
+      },
+      {
+        "day": "Saturday",
+        "meal": "Vegetable pulao, curd & pickle"
+      },
+      {
+        "day": "Sunday",
+        "meal": "Ragi dosa, sambar & coconut chutney"
+      }
+    ]
+  },
+  {
+    "id": "deccan-dabba",
+    "name": "Deccan Dabba",
+    "cuisine": "Hyderabadi",
+    "price": 150,
+    "category": "non-veg",
+    "rating": 4.8,
+    "neighbourhood": "Bellandur",
+    "description": "Ayesha’s aromatic Deccan recipes, cooked in small batches.",
+    "menu": [
+      {
+        "day": "Monday",
+        "meal": "Chicken curry, bagara rice & salad"
+      },
+      {
+        "day": "Tuesday",
+        "meal": "Egg masala, chapati & dal"
+      },
+      {
+        "day": "Wednesday",
+        "meal": "Keema matar, rice & raita"
+      },
+      {
+        "day": "Thursday",
+        "meal": "Chicken dalcha, rice & pickle"
+      },
+      {
+        "day": "Friday",
+        "meal": "Fish fry, khatti dal & rice"
+      },
+      {
+        "day": "Saturday",
+        "meal": "Chicken tahari & cucumber raita"
+      },
+      {
+        "day": "Sunday",
+        "meal": "Hyderabadi chicken biryani & salan"
+      }
+    ]
+  },
+  {
+    "id": "marathi-mess",
+    "name": "Aai’s Kitchen",
+    "cuisine": "Maharashtrian",
+    "price": 115,
+    "category": "veg",
+    "rating": 4.7,
+    "neighbourhood": "Whitefield",
+    "description": "Simple, soulful meals inspired by Aai’s Pune kitchen.",
+    "menu": [
+      {
+        "day": "Monday",
+        "meal": "Varan bhaat, batata bhaji & poli"
+      },
+      {
+        "day": "Tuesday",
+        "meal": "Matki usal, bhakri & koshimbir"
+      },
+      {
+        "day": "Wednesday",
+        "meal": "Pithla, bhakri & thecha"
+      },
+      {
+        "day": "Thursday",
+        "meal": "Bharli vangi, poli & dal"
+      },
+      {
+        "day": "Friday",
+        "meal": "Masale bhaat, raita & papad"
+      },
+      {
+        "day": "Saturday",
+        "meal": "Zunka, jowar bhakri & salad"
+      },
+      {
+        "day": "Sunday",
+        "meal": "Chole, puri & sheera"
+      }
+    ]
+  },
+  {
+    "id": "rajasthan-rasoi",
+    "name": "Desert Rasoi",
+    "cuisine": "Rajasthani",
+    "price": 125,
+    "category": "veg",
+    "rating": 4.6,
+    "neighbourhood": "Marathahalli",
+    "description": "Sunita’s hearty Rajasthani favourites and handmade rotis.",
+    "menu": [
+      {
+        "day": "Monday",
+        "meal": "Gatte ki sabzi, roti & rice"
+      },
+      {
+        "day": "Tuesday",
+        "meal": "Panchmel dal, bati & chutney"
+      },
+      {
+        "day": "Wednesday",
+        "meal": "Ker sangri, bajra roti & curd"
+      },
+      {
+        "day": "Thursday",
+        "meal": "Papad ki sabzi, rice & phulka"
+      },
+      {
+        "day": "Friday",
+        "meal": "Kadhi, jeera rice & aloo sabzi"
+      },
+      {
+        "day": "Saturday",
+        "meal": "Methi besan, roti & dal"
+      },
+      {
+        "day": "Sunday",
+        "meal": "Dal bati, churma & chaas"
+      }
+    ]
+  },
+  {
+    "id": "andhra-intillu",
+    "name": "Intillu",
+    "cuisine": "Andhra",
+    "price": 135,
+    "category": "non-veg",
+    "rating": 4.8,
+    "neighbourhood": "Domlur",
+    "description": "Lakshmi’s bold Andhra meals with freshly ground spice blends.",
+    "menu": [
+      {
+        "day": "Monday",
+        "meal": "Andhra chicken curry, rice & pappu"
+      },
+      {
+        "day": "Tuesday",
+        "meal": "Egg pulusu, rice & beans fry"
+      },
+      {
+        "day": "Wednesday",
+        "meal": "Fish pulusu, rice & rasam"
+      },
+      {
+        "day": "Thursday",
+        "meal": "Gongura chicken, rice & curd"
+      },
+      {
+        "day": "Friday",
+        "meal": "Chicken fry, tomato pappu & rice"
+      },
+      {
+        "day": "Saturday",
+        "meal": "Egg biryani, raita & pickle"
+      },
+      {
+        "day": "Sunday",
+        "meal": "Chicken pulao, salan & curd"
+      }
+    ]
+  },
+  {
+    "id": "satvik-spoon",
+    "name": "Satvik Spoon",
+    "cuisine": "North Indian",
+    "price": 120,
+    "category": "veg",
+    "rating": 4.5,
+    "neighbourhood": "Malleshwaram",
+    "description": "Fresh vegetarian lunches with generous vegetables and gentle spices.",
+    "menu": [
+      {
+        "day": "Monday",
+        "meal": "Moong dal, phulka & seasonal sabzi"
+      },
+      {
+        "day": "Tuesday",
+        "meal": "Aloo matar, rice & cucumber salad"
+      },
+      {
+        "day": "Wednesday",
+        "meal": "Paneer bhurji, phulka & dal"
+      },
+      {
+        "day": "Thursday",
+        "meal": "Lauki chana dal, rice & curd"
+      },
+      {
+        "day": "Friday",
+        "meal": "Vegetable khichdi, kadhi & pickle"
+      },
+      {
+        "day": "Saturday",
+        "meal": "Chana masala, phulka & salad"
+      },
+      {
+        "day": "Sunday",
+        "meal": "Vegetable pulao, raita & halwa"
+      }
+    ]
+  },
+  {
+    "id": "coastal-home",
+    "name": "Coastal Home",
+    "cuisine": "Mangalorean",
+    "price": 165,
+    "category": "non-veg",
+    "rating": 4.9,
+    "neighbourhood": "Ulsoor",
+    "description": "Maria’s coastal family recipes, prepared fresh each morning.",
+    "menu": [
+      {
+        "day": "Monday",
+        "meal": "Fish curry, boiled rice & sukka vegetables"
+      },
+      {
+        "day": "Tuesday",
+        "meal": "Chicken sukka, neer dosa & salad"
+      },
+      {
+        "day": "Wednesday",
+        "meal": "Egg gassi, rice & beans palya"
+      },
+      {
+        "day": "Thursday",
+        "meal": "Fish fry, dal & boiled rice"
+      },
+      {
+        "day": "Friday",
+        "meal": "Chicken gassi, rice rotti & salad"
+      },
+      {
+        "day": "Saturday",
+        "meal": "Prawn sukka, rice & rasam"
+      },
+      {
+        "day": "Sunday",
+        "meal": "Chicken pulao, raita & coconut pudding"
+      }
+    ]
+  }
+]
