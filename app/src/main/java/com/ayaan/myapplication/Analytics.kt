@@ -10,8 +10,8 @@ interface Analytics {
 }
 
 class LogcatAnalytics : Analytics {
-    override fun kitchenListViewed() { Log.i("TiffinAnalytics", "kitchen_list_viewed") }
-    override fun kitchenDetailViewed(kitchenId: String) { Log.i("TiffinAnalytics", "kitchen_detail_viewed kitchen_id=$kitchenId") }
-    override fun paywallViewed(source: String) { Log.i("TiffinAnalytics", "paywall_viewed source=$source") }
-    override fun purchaseCompleted() { Log.i("TiffinAnalytics", "purchase_completed") }
+    override fun kitchenListViewed() { Log.i("Analytics", "kitchen ist viewed") }
+    override fun kitchenDetailViewed(kitchenId: String) { Log.i("Analytics", "kitchen detail $kitchenId viewed ") }
+    override fun paywallViewed(source: String) { Log.i("Analytics", "paywall viewed with source=$source") }
+    override fun purchaseCompleted() { Log.i("Analytics", "purchase completed") }
 }
